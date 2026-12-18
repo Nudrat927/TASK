@@ -1,0 +1,108 @@
+{
+  "users": [],
+  "categories": [
+    {
+      "_id": "cat_workstation",
+      "name": "Workstation Hardware",
+      "description": "Machined input devices, ergonomic mounts, and precision desk infrastructure.",
+      "createdAt": "2026-12-18T05:15:39.013Z",
+      "updatedAt": "2026-12-18T05:15:39.013Z"
+    },
+    {
+      "_id": "cat_metrology",
+      "name": "Precision Metrology",
+      "description": "Calibrated measurement instruments, digital calipers, and inspection trays.",
+      "createdAt": "2026-12-18T05:15:39.013Z",
+      "updatedAt": "2026-12-18T05:15:39.013Z"
+    },
+    {
+      "_id": "cat_lighting",
+      "name": "Studio Lighting",
+      "description": "Architectural LED task illumination with high-CRI neutral output.",
+      "createdAt": "2026-12-18T05:15:39.013Z",
+      "updatedAt": "2026-12-18T05:15:39.013Z"
+    },
+    {
+      "_id": "cat_connectivity",
+      "name": "Connectivity & Power",
+      "description": "Thunderbolt workstation docks, braided bus cables, and power hubs.",
+      "createdAt": "2026-12-18T05:15:39.013Z",
+      "updatedAt": "2026-12-18T05:15:39.013Z"
+    }
+  ],
+  "products": [
+    {
+      "_id": "prod_kestrel_tkl",
+      "name": "Kestrel CNC-75 Mechanical Keyboard",
+      "description": "Bead-blasted 6063 anodized aluminum chassis with gasket-mounted tactile switches, double-shot PBT slate keycaps, and detachable braided USB-C interconnect.",
+      "price": 249,
+      "quantity": 28,
+      "category": "cat_workstation",
+      "imageUrl": "/src/assets/images/prod_mechanical_keyboard_1797570596898.jpg",
+      "cloudinaryId": "",
+      "createdAt": "2026-12-18T05:15:39.013Z",
+      "updatedAt": "2026-12-18T05:15:39.013Z"
+    },
+    {
+      "_id": "prod_arc_monitor_arm",
+      "name": "Arc M1 Articulated Monitor Arm",
+      "description": "Counterbalanced gas-spring VESA mount machined from matte charcoal aluminum with integrated internal cable routing and tool-free tension calibration.",
+      "price": 185,
+      "quantity": 14,
+      "category": "cat_workstation",
+      "imageUrl": "/src/assets/images/prod_monitor_arm_1797570594822.jpg",
+      "cloudinaryId": "",
+      "createdAt": "2026-12-18T05:15:39.013Z",
+      "updatedAt": "2026-12-18T05:15:39.013Z"
+    },
+    {
+      "_id": "prod_caliper_150",
+      "name": "Digimatic 150mm Precision Caliper Kit",
+      "description": "Hardened stainless steel digital vernier caliper with 0.01mm resolution, zero-drift capacitive encoder, and CNC-milled billet aluminum storage tray.",
+      "price": 164.5,
+      "quantity": 9,
+      "category": "cat_metrology",
+      "imageUrl": "/src/assets/images/prod_precision_caliper_1797570597328.jpg",
+      "cloudinaryId": "",
+      "createdAt": "2026-12-18T05:15:39.013Z",
+      "updatedAt": "2026-12-18T05:15:39.013Z"
+    },
+    {
+      "_id": "prod_atelier_task_lamp",
+      "name": "Atelier Brass & Matte Task Lamp",
+      "description": "Dual-articulated architectural luminaire with 97 CRI warm-neutral LED bar, machined brass friction hinges, and weighted cast-iron base.",
+      "price": 310,
+      "quantity": 6,
+      "category": "cat_lighting",
+      "imageUrl": "/src/assets/images/prod_task_lamp_1797570596600.jpg",
+      "cloudinaryId": "",
+      "createdAt": "2026-12-18T05:15:39.013Z",
+      "updatedAt": "2026-12-18T05:15:39.013Z"
+    },
+    {
+      "_id": "prod_tb4_dock",
+      "name": "Vektor Thunderbolt 4 Workstation Dock",
+      "description": "Milled silver aluminum 11-port expansion hub delivering 96W host power delivery, dual 4K display output, UHS-II SD reader, and 40Gbps throughput.",
+      "price": 279,
+      "quantity": 21,
+      "category": "cat_connectivity",
+      "imageUrl": "/src/assets/images/prod_thunderbolt_dock_1797570596580.jpg",
+      "cloudinaryId": "",
+      "createdAt": "2026-12-18T05:15:39.013Z",
+      "updatedAt": "2026-12-18T05:15:39.013Z"
+    },
+    {
+      "_id": "prod_studio_desk_mat",
+      "name": "Merino Acoustic Desk Pad & Tray Set",
+      "description": "Dense 4mm German merino wool felt work surface paired with an anodized aluminum pen and hardware catchall tray.",
+      "price": 88,
+      "quantity": 42,
+      "category": "cat_workstation",
+      "imageUrl": "/src/assets/images/hero_workspace_equipment_1797570595816.jpg",
+      "cloudinaryId": "",
+      "createdAt": "2026-12-18T05:15:39.013Z",
+      "updatedAt": "2026-12-18T05:15:39.013Z"
+    }
+  ],
+  "orders": []
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Kestrel Supply — Smart Inventory & Order Management",
+  "description": "Production-ready MERN inventory, storefront, and order fulfillment platform with role-based access, automated stock control, and SMTP email notifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
